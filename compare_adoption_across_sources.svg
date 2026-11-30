@@ -17,55 +17,55 @@
 <line x1="80" y1="60.0" x2="650" y2="60.0" stroke="#e0e0e0" stroke-width="1" />
 <text x="70" y="64.0" text-anchor="end" font-size="12" fill="#666">7M</text>
 <text x="147.0" y="430" transform="rotate(-25 147.0 430)" text-anchor="end" font-size="11" font-weight="600" fill="#333">google-genai</text>
-<rect x="95.1" y="355.45545" width="26.599999999999998" height="54.54455" fill="#3182bd" rx="2" />
-<text x="108.39999999999999" y="351.45545" transform="rotate(-45 108.39999999999999 351.45545)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.09M</text>
-<title>openinference: 1,090,891</title>
-<rect x="123.69999999999999" y="285.10515" width="26.599999999999998" height="124.89484999999999" fill="#e6550d" rx="2" />
-<text x="137.0" y="281.10515" transform="rotate(-45 137.0 281.10515)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">2.50M</text>
-<title>openllmetry: 2,497,897</title>
-<rect x="152.29999999999998" y="312.61834999999996" width="26.599999999999998" height="97.38165000000001" fill="#31a354" rx="2" />
-<text x="165.6" y="308.61834999999996" transform="rotate(-45 165.6 308.61834999999996)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.95M</text>
-<title>opentelemetry: 1,947,633</title>
+<rect x="95.1" y="357.10325" width="26.599999999999998" height="52.89675" fill="#3182bd" rx="2" />
+<text x="108.39999999999999" y="353.10325" transform="rotate(-45 108.39999999999999 353.10325)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.06M</text>
+<title>openinference: 1,057,935</title>
+<rect x="123.69999999999999" y="270.70124999999996" width="26.599999999999998" height="139.29875" fill="#e6550d" rx="2" />
+<text x="137.0" y="266.70124999999996" transform="rotate(-45 137.0 266.70124999999996)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">2.79M</text>
+<title>openllmetry: 2,785,975</title>
+<rect x="152.29999999999998" y="312.5031" width="26.599999999999998" height="97.4969" fill="#31a354" rx="2" />
+<text x="165.6" y="308.5031" transform="rotate(-45 165.6 308.5031)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.95M</text>
+<title>opentelemetry: 1,949,938</title>
 <text x="261.0" y="430" transform="rotate(-25 261.0 430)" text-anchor="end" font-size="11" font-weight="600" fill="#333">openai-agents</text>
-<rect x="209.1" y="323.6592" width="26.599999999999998" height="86.3408" fill="#3182bd" rx="2" />
-<text x="222.4" y="319.6592" transform="rotate(-45 222.4 319.6592)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.73M</text>
-<title>openinference: 1,726,816</title>
-<rect x="237.7" y="307.3956" width="26.599999999999998" height="102.6044" fill="#e6550d" rx="2" />
-<text x="251.0" y="303.3956" transform="rotate(-45 251.0 303.3956)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">2.05M</text>
-<title>openllmetry: 2,052,088</title>
-<rect x="266.3" y="323.96569999999997" width="26.599999999999998" height="86.0343" fill="#31a354" rx="2" />
-<text x="279.6" y="319.96569999999997" transform="rotate(-45 279.6 319.96569999999997)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.72M</text>
-<title>opentelemetry: 1,720,686</title>
+<rect x="209.1" y="322.5786" width="26.599999999999998" height="87.42139999999999" fill="#3182bd" rx="2" />
+<text x="222.4" y="318.5786" transform="rotate(-45 222.4 318.5786)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.75M</text>
+<title>openinference: 1,748,428</title>
+<rect x="237.7" y="294.1167" width="26.599999999999998" height="115.8833" fill="#e6550d" rx="2" />
+<text x="251.0" y="290.1167" transform="rotate(-45 251.0 290.1167)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">2.32M</text>
+<title>openllmetry: 2,317,666</title>
+<rect x="266.3" y="325.0479" width="26.599999999999998" height="84.9521" fill="#31a354" rx="2" />
+<text x="279.6" y="321.0479" transform="rotate(-45 279.6 321.0479)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.70M</text>
+<title>opentelemetry: 1,699,042</title>
 <text x="375.0" y="430" transform="rotate(-25 375.0 430)" text-anchor="end" font-size="11" font-weight="600" fill="#333">openai</text>
-<rect x="323.1" y="256.72415" width="26.599999999999998" height="153.27585" fill="#3182bd" rx="2" />
-<text x="336.40000000000003" y="252.72415" transform="rotate(-45 336.40000000000003 252.72415)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">3.07M</text>
-<title>openinference: 3,065,517</title>
-<rect x="351.70000000000005" y="224.90705" width="26.599999999999998" height="185.09295" fill="#e6550d" rx="2" />
-<text x="365.00000000000006" y="220.90705" transform="rotate(-45 365.00000000000006 220.90705)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">3.70M</text>
-<title>openllmetry: 3,701,859</title>
-<rect x="380.3" y="264.94259999999997" width="26.599999999999998" height="145.0574" fill="#31a354" rx="2" />
-<text x="393.6" y="260.94259999999997" transform="rotate(-45 393.6 260.94259999999997)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">2.90M</text>
-<title>opentelemetry: 2,901,148</title>
+<rect x="323.1" y="254.14395" width="26.599999999999998" height="155.85605" fill="#3182bd" rx="2" />
+<text x="336.40000000000003" y="250.14395" transform="rotate(-45 336.40000000000003 250.14395)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">3.12M</text>
+<title>openinference: 3,117,121</title>
+<rect x="351.70000000000005" y="211.73065000000003" width="26.599999999999998" height="198.26934999999997" fill="#e6550d" rx="2" />
+<text x="365.00000000000006" y="207.73065000000003" transform="rotate(-45 365.00000000000006 207.73065000000003)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">3.97M</text>
+<title>openllmetry: 3,965,387</title>
+<rect x="380.3" y="260.67975" width="26.599999999999998" height="149.32025" fill="#31a354" rx="2" />
+<text x="393.6" y="256.67975" transform="rotate(-45 393.6 256.67975)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">2.99M</text>
+<title>opentelemetry: 2,986,405</title>
 <text x="489.0" y="430" transform="rotate(-25 489.0 430)" text-anchor="end" font-size="11" font-weight="600" fill="#333">langchain</text>
-<rect x="437.1" y="223.2181" width="26.599999999999998" height="186.7819" fill="#3182bd" rx="2" />
-<text x="450.40000000000003" y="219.2181" transform="rotate(-45 450.40000000000003 219.2181)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">3.74M</text>
-<title>openinference: 3,735,638</title>
-<rect x="465.70000000000005" y="197.9697" width="26.599999999999998" height="212.0303" fill="#e6550d" rx="2" />
-<text x="479.00000000000006" y="193.9697" transform="rotate(-45 479.00000000000006 193.9697)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">4.24M</text>
-<title>openllmetry: 4,240,606</title>
-<rect x="494.3" y="407.32405" width="26.599999999999998" height="2.67595" fill="#31a354" rx="2" />
-<text x="507.6" y="403.32405" transform="rotate(-45 507.6 403.32405)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">53.5k</text>
-<title>opentelemetry: 53,519</title>
+<rect x="437.1" y="222.9035" width="26.599999999999998" height="187.0965" fill="#3182bd" rx="2" />
+<text x="450.40000000000003" y="218.9035" transform="rotate(-45 450.40000000000003 218.9035)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">3.74M</text>
+<title>openinference: 3,741,930</title>
+<rect x="465.70000000000005" y="196.97320000000002" width="26.599999999999998" height="213.02679999999998" fill="#e6550d" rx="2" />
+<text x="479.00000000000006" y="192.97320000000002" transform="rotate(-45 479.00000000000006 192.97320000000002)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">4.26M</text>
+<title>openllmetry: 4,260,536</title>
+<rect x="494.3" y="407.1607" width="26.599999999999998" height="2.8393" fill="#31a354" rx="2" />
+<text x="507.6" y="403.1607" transform="rotate(-45 507.6 403.1607)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">56.8k</text>
+<title>opentelemetry: 56,786</title>
 <text x="603.0" y="430" transform="rotate(-25 603.0 430)" text-anchor="end" font-size="11" font-weight="600" fill="#333">anthropic</text>
-<rect x="551.1" y="336.73075" width="26.599999999999998" height="73.26925" fill="#3182bd" rx="2" />
-<text x="564.4" y="332.73075" transform="rotate(-45 564.4 332.73075)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.47M</text>
-<title>openinference: 1,465,385</title>
-<rect x="579.7" y="231.93689999999998" width="26.599999999999998" height="178.06310000000002" fill="#e6550d" rx="2" />
-<text x="593.0" y="227.93689999999998" transform="rotate(-45 593.0 227.93689999999998)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">3.56M</text>
-<title>openllmetry: 3,561,262</title>
-<rect x="608.3000000000001" y="407.8313" width="26.599999999999998" height="2.1687" fill="#31a354" rx="2" />
-<text x="621.6" y="403.8313" transform="rotate(-45 621.6 403.8313)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">43.4k</text>
-<title>opentelemetry: 43,374</title>
+<rect x="551.1" y="336.44399999999996" width="26.599999999999998" height="73.55600000000001" fill="#3182bd" rx="2" />
+<text x="564.4" y="332.44399999999996" transform="rotate(-45 564.4 332.44399999999996)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">1.47M</text>
+<title>openinference: 1,471,120</title>
+<rect x="579.7" y="219.7455" width="26.599999999999998" height="190.2545" fill="#e6550d" rx="2" />
+<text x="593.0" y="215.7455" transform="rotate(-45 593.0 215.7455)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">3.81M</text>
+<title>openllmetry: 3,805,090</title>
+<rect x="608.3000000000001" y="407.8368" width="26.599999999999998" height="2.1632" fill="#31a354" rx="2" />
+<text x="621.6" y="403.8368" transform="rotate(-45 621.6 403.8368)" text-anchor="start" font-size="8.5" font-weight="bold" fill="#555">43.3k</text>
+<title>opentelemetry: 43,264</title>
 <rect x="670" y="60" width="18" height="18" fill="#3182bd" rx="3" />
 <text x="695" y="74" font-size="13" fill="#333">openinference</text>
 <rect x="670" y="90" width="18" height="18" fill="#e6550d" rx="3" />
